@@ -1,0 +1,6 @@
+{
+  "name": "Shingal Community Care",
+  "description": "Registered NDIS service provider offering compassionate personal care, community access, transport, and daily living support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
